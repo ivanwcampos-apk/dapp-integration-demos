@@ -13,7 +13,7 @@
   "dependencies": {
     "@aptos-labs/wallet-adapter-react": "^2.3.5",
     "@aptos-labs/wallet-standard": "^0.0.12",
-    "@babel/core": "^7.16.0",
+    "@babel/core": "^7.29.6",
     "@bitget-wallet/aptos-wallet-adapter": "^0.1.1",
     "@blocto/aptos-wallet-adapter-plugin": "^0.2.9",
     "@mysten/sui.js": "^0.50.0",
